@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dyngen-gpu-simulator"
+version = "0.1.0"
+description = "Double precision CUDA explicit tau-leaping for dyngen gene regulatory systems"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+cuda12 = ["cupy-cuda12x>=13,<14"]
+test = ["pytest>=7", "build"]
+
+[project.scripts]
+dyngen-simulator = "dyngen_simulator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dyngen_simulator = ["*.cu", "*.R"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

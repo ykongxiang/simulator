@@ -1,0 +1,10 @@
+{
+  "backbone": "linear",
+  "branches": 1,
+  "genes": 500,
+  "tfs": 100,
+  "base_seed": 1601,
+  "realnet": "regulatorycircuits_06_endothelial_cells",
+  "tau": 0.008333333333333333,
+  "times": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96]
+}

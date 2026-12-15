@@ -1,0 +1,8 @@
+{
+  "description": "SHA-256 of the existing GPU implementation before standalone packaging. etl.py and etl.cu are copied byte for byte; R export is adapted for standalone paths.",
+  "files": {
+    "dyngen_gpu_etl.py": "e2c9f5a8ec5e4f6277c950247a00563b361c9f52a9683c1cd3f7617b954b16b2",
+    "dyngen_gpu_etl.cu": "6498b5f971fbf6add55bf537c8bf65426f0028c61d26e77233bc94ac8577ee0a",
+    "dyngen_branching_gpu.R": "656f8e58855e600eed8bf520e142e7364485e065ee6d0c0a10c7a49888290dd3"
+  }
+}
